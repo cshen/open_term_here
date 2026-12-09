@@ -142,4 +142,8 @@ separately under Privacy & Security > Automation.
 
 ## Support
 
-If you find OpenTermHere useful, you can [buy me a coffee](https://buymeacoffee.com/chhshenq).
+If you find OpenTermHere useful, you can support its development:
+
+<a href="https://buymeacoffee.com/chhshenq">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="217">
+</a>
