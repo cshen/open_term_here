@@ -1,0 +1,12 @@
+{
+  "hoverFocus" : {
+    "delay" : 2,
+    "enabled" : true
+  },
+  "shortcut" : {
+    "key" : "T",
+    "modifiers" : [
+      "command"
+    ]
+  }
+}
