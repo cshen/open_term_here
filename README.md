@@ -139,3 +139,7 @@ Accessibility and Input Monitoring access are checked before the shortcut
 monitor starts. The app checks the tap every two seconds and re-enables or
 recreates it if it stops working. Finder and iTerm2 automation are controlled
 separately under Privacy & Security > Automation.
+
+## Support
+
+If you find OpenTermHere useful, you can [buy me a coffee](https://buymeacoffee.com/chhshenq).
